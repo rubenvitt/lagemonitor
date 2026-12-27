@@ -2,6 +2,7 @@
 name = "lagemonitor"
 version = "0.1.0"
 edition = "2024"
+license = "CC-BY-NC-SA-4.0"
 rust-version = "1.99"
 default-run = "lagemonitor"
 

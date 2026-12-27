@@ -17,3 +17,20 @@ Verkehrslage (in der Suite einzeln schaltbar): Verkehrsfluss und Baustellen/Sper
 ## Entwicklung
 
 `mise run dev` startet den Server, `mise run check` ist das Qualitäts-Gate, `mise run image` baut das Image lokal.
+
+## Lizenz
+
+Copyright (C) 2026 Ruben Vitt
+
+Dieses Werk steht unter der
+[Creative Commons Namensnennung – Nicht kommerziell – Weitergabe unter gleichen Bedingungen 4.0 International](LICENSE)
+(SPDX: `CC-BY-NC-SA-4.0`). Du darfst es nutzen, weitergeben und ändern, aber nicht kommerziell.
+Wer eine geänderte Fassung weitergibt, muss sie unter derselben Lizenz weitergeben und den
+Urheber nennen. Es gibt keine Gewährleistung.
+
+Nicht unter dieser Lizenz stehen:
+
+- Schriften: SIL Open Font License 1.1, Lizenztexte unter `frontend/src/assets/fonts/lizenzen/`.
+- Bilder, Fotos und Grafiken Dritter: Sie behalten die Lizenz ihrer Quelle.
+- Name und Zeichen des Deutschen Roten Kreuzes und das Rotkreuzzeichen: Sie sind rechtlich
+  geschützt, diese Lizenz gibt kein Recht, sie zu verwenden.
