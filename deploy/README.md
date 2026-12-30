@@ -210,18 +210,7 @@ den Dienst `lagemonitor` mit dem Status `running` (oder `Up`).
 
 ## 6. Den Bildschirm (Kiosk) auf den Lagemonitor stellen
 
-Wenn der Kiosk-Bildschirm noch nicht eingerichtet ist, folge der Anleitung in [`kiosk/README.md`](kiosk/README.md). Dort trägst du in Schritt 3 diese Adresse ein:
-
-```text
-KIOSK_URL=http://127.0.0.1:8080
-```
-
-War der Kiosk schon eingerichtet, wiederhole dort Schritt 1 (für `curl`) und Schritt 5 (der Dienst wartet jetzt, bis der Lagemonitor antwortet), dann `sudo systemctl daemon-reload`. Danach änderst du die Adresse (Schritt 3) und startest ihn neu (Schritt 6):
-
-```bash
-echo 'KIOSK_URL=http://127.0.0.1:8080' | sudo tee /etc/default/lagemonitor-kiosk
-sudo systemctl restart lagemonitor-kiosk
-```
+Der Kiosk kommt aus [`rubenvitt/fuekw-deploy`](https://github.com/rubenvitt/fuekw-deploy/tree/main/kiosk) und wird dort über `host/manifest` eingerichtet. Auch die angezeigte Adresse (`KIOSK_URL=http://127.0.0.1:8080`) steht dort. Von Hand geänderte Dateien überschreibt der nächste Rollout.
 
 **So prüfst du es:** Nach wenigen Sekunden zeigt der Bildschirm den Lagemonitor. Auf einem anderen Gerät im Fahrzeugnetz erreichst du ihn unter `http://<LAN_IP>:8080`.
 
